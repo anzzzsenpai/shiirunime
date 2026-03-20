@@ -1,4 +1,4 @@
-const API_ROOT = 'https://YOUR_DOMAIN_OR_RAILWAY_URL/api';
+const API_ROOT = 'http://localhost:5252/api';
 const STORAGE_KEY = 'animeData';
 let animeItems = [];
 

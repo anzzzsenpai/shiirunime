@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiirunime ID</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Shiirunime ID</div>
+      <nav class="menu">
+        <a href="#" class="active" data-page="home">Home</a>
+        <a href="#" data-page="list">Anime List</a>
+        <a href="#" data-page="ongoing">Ongoing</a>
+        <a href="#" data-page="popular">Popular</a>
+        <a href="#" data-page="jadwal">Jadwal Rilis</a>
+      </nav>
+      <div class="actions">
+        <label class="switch">
+          <input id="nightMode" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Nonton Anime Sub Indo Terbaru</h1>
+        <p>Streaming anime kualitas HD dengan subtitle Indonesia lengkap dan update setiap hari.</p>
+      </div>
+      <div class="search-holder">
+        <input id="search" type="text" placeholder="Cari judul anime..." autocomplete="off" />
+      </div>
+    </section>
+
+
+    <main class="main-grid" id="mainGrid">
+      <section class="anime-list" id="listSection">
+        <div class="section-title" id="sectionTitle">Episode Terbaru</div>
+        <div class="cards" id="animeGrid"></div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="box">
+          <h3>Top Rating Anime</h3>
+          <ul id="topRating"></ul>
+        </div>
+        <div class="box">
+          <h3>Series Popular Winter 2026</h3>
+          <div class="small-grid" id="popularSeries"></div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="detail-modal" id="detailModal" aria-hidden="true">
+      <div class="modal-card">
+        <button class="close-btn" id="closeModal" aria-label="Tutup">×</button>
+        <div id="detailContent"></div>
+      </div>
+    </section>
+
+    <section id="jadwalSection" class="schedule hidden">
+      <div class="section-title">Jadwal Rilis</div>
+      <p>Kamu bisa buat data jadwal episode baru di sini nanti (fake data/placeholder).</p>
+      <ul>
+        <li>Senin - One Piece EP... </li>
+        <li>Selasa - Jujutsu Kaisen EP... </li>
+        <li>Rabu - Attack on Titan EP... </li>
+      </ul>
+    </section>
+
+    <footer class="footer">© 2026 Shiirunime ID. Demo statis tanpa streaming layanan resmi.</footer>
+  </div>
+
+  <script src="anime.js"></script>
+</body>
+</html>
